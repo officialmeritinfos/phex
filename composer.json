@@ -1,0 +1,38 @@
+{
+    "name": "phex-lang/phex",
+    "description": "Phex - a strongly-typed superset of PHP that compiles to native PHP.",
+    "type": "project",
+    "require": {
+        "nikic/php-parser": "^5.0@dev",
+        "symfony/console": "8.1.x-dev"
+    },
+    "require-dev": {
+        "pestphp/pest": "5.x-dev"
+    },
+    "scripts": {
+        "test": "pest"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "PhexLang\\Phex\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Michael Erastus",
+            "email": "michaelerastus9@gmail.com"
+        }
+    ],
+    "minimum-stability": "dev",
+    "config": {
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    }
+}

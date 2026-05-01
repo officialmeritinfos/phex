@@ -1,0 +1,27 @@
+#!/usr/bin/env php
+<?php
+
+declare(strict_types=1);
+
+/**
+ * Phex CLI Entry Point.
+ *
+ * This file bootstraps the Phex command-line application.
+ *
+ * RESPONSIBILITIES:
+ * - Load Composer's autoloader.
+ * - Initialize the Symfony Console application.
+ * - Register CLI commands as the compiler grows.
+ * - Execute the command-line application.
+ *
+ * IMPORTANT:
+ * Keep this file lightweight. Compiler logic must live inside src/.
+ */
+
+require __DIR__ . '/../vendor/autoload.php';
+
+use Symfony\Component\Console\Application;
+
+$application = new Application('Phex CLI', '0.1.0');
+
+$application->run();
